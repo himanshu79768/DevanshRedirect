@@ -1,5 +1,5 @@
 import React from 'react';
-import coverImg from '@/Icons/coverpage.jpg'; // correct Vite import
+import coverImg from '@/Icons/coverpage.png'; // correct Vite import
 
 export const AppIconPlaceholder: React.FC<React.ImgHTMLAttributes<HTMLImageElement>> = (props) => (
   <img
