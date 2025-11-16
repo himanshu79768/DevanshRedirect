@@ -6,8 +6,8 @@ export const AppIconPlaceholder: React.FC<React.ImgHTMLAttributes<HTMLImageEleme
     src={coverImg}
     alt="App Icon"
     style={{
-      width: "100px",
-      height: "100px",
+      width: "130px",
+      height: "130px",
       borderRadius: "22px",
       objectFit: "cover"
     }}
