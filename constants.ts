@@ -2,7 +2,7 @@ export const APP_NAME = "Gayatri Timbers";
 export const APP_SUBTITLE = "The official APK download page for your business management solution.";
 export const APP_DESCRIPTION = "A lightweight app for Gayatri Timbers — manage stock, invoices, parties and daily business operations. Fast, secure and optimized for shop owners.";
 
-export const OFFICIAL_APK_URL = "https://github.com/himanshu79768/Devansh/releases/download/v1.0.1/GayatriTimbers-v1.apk";
+export const OFFICIAL_APK_URL = "https://gayatritimber.netlify.app/GayatriTimbers-v1.apk";
 export const APKPURE_URL = "https://apkpure.com/";
 export const WEB_APP_URL = "https://gayatritimbers.netlify.app/#/dashboard";
 
