@@ -1,3 +1,4 @@
+
 import React from 'react';
 import {
   APP_NAME,
@@ -122,12 +123,10 @@ const App: React.FC = () => {
 
 
         {/* Footer */}
-        <AnimatedSection delay={0.2}>
-          <footer className="mt-4 py-8 text-center text-[#0b3728]/60 border-t border-[#0b3728]/10">
-            <p>&copy; {new Date().getFullYear()} {COPYRIGHT_HOLDER}. All Rights Reserved.</p>
-             <p className="text-sm mt-2">Developed by {DEVELOPER_NAME} | Contact: {DEVELOPER_PHONE}</p>
-          </footer>
-        </AnimatedSection>
+        <footer className="mt-4 py-8 text-center text-[#0b3728]/60 border-t border-[#0b3728]/10">
+          <p>&copy; {new Date().getFullYear()} {COPYRIGHT_HOLDER}. All Rights Reserved.</p>
+            <p className="text-sm mt-2">Developed by {DEVELOPER_NAME} | Contact: {DEVELOPER_PHONE}</p>
+        </footer>
       </main>
     </div>
   );
