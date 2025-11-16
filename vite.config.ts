@@ -10,6 +10,16 @@ export default defineConfig(({ mode }) => {
         host: '0.0.0.0',
       },
       plugins: [react()],
+
+      // ✅ IMPORTANT FIX: Vite must not process APK files.
+      publicDir: "public",
+      assetsInclude: ["**/*.apk"],
+
+      build: {
+        // ensures APK is copied as-is
+        copyPublicDir: true,
+      },
+
       define: {
         'process.env.API_KEY': JSON.stringify(env.GEMINI_API_KEY),
         'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY)
